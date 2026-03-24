@@ -1,7 +1,7 @@
-# 📝 Task Manager Web App
+# 📝 Task Manager Web Application
 
 ## 📌 Overview
-A simple Task Manager web application that allows users to add and manage daily tasks.
+A simple web-based Task Manager that allows users to add and manage daily tasks efficiently.
 
 ## 🚀 Features
 - Add tasks dynamically
@@ -17,6 +17,9 @@ A simple Task Manager web application that allows users to add and manage daily 
 - index.html
 - style.css
 - script.js
+
+## 🔗 Live Demo
+(Add GitHub Pages link here)
 
 ## 👤 Author
 Dhruv Aanand
