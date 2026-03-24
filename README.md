@@ -19,7 +19,7 @@ A simple web-based Task Manager that allows users to add and manage daily tasks 
 - script.js
 
 ## 🔗 Live Demo
-(Add GitHub Pages link here)
+https://dhruvx-26.github.io/Task-Manager-Web-Application/
 
 ## 👤 Author
 Dhruv Aanand
